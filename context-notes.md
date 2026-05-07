@@ -11,3 +11,5 @@
 - Commit was attempted with message `버팔로 빌스 팬 페이지 추가`, but Git stopped because `user.name` and `user.email` are not configured in this repository or globally.
 - Browser review comments asked for a smoother hero CTA and more beginner NFL formation context, so the CTA now reads `빌스 입문 가이드` and the new fan section includes short offense and defense formation cards.
 - Follow-up browser verification confirmed the updated CTA text, the revised guide heading, the formation cards, the CTA scroll behavior, and no console errors.
+- Schedule section review asked for the heading to stay on one desktop line, so the heading now has a section-specific width override instead of changing the shared heading style.
+- Browser verification confirmed the schedule heading renders on one desktop line and no console errors are present.
